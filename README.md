@@ -21,7 +21,7 @@ A simple and responsive frontend calculator built using HTML and CSS. This proje
 2. Open `Calculator-design.html` in your browser
 
 ## 📸 Screenshot
-![Uploading Calculator design.png…]()
+<img width="610" height="627" alt="Calculator design" src="https://github.com/user-attachments/assets/663ddf89-7af2-4eaa-8ecc-89b97e21deca" />
 
 
 ## 🎯 Future Improvements
